@@ -17,7 +17,7 @@ https://roadmap.sh/projects/image-grid
 
 ```bash
 git clone https://github.com/<your-username>/image-grid-layout.git
-cd basic-html-website
+cd image-grid-layout
 ```
 
 # image-grid-layout
